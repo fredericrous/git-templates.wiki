@@ -16,6 +16,6 @@ Note: the prepare-commit-msg and commit-msg hooks can't be bypassed this way
 
 If you like having the warning but would prefer the commit or push not to fail, replace the line `exit $EXIT_CODE` in `pre-commit` and `pre-push` by `break` or just remove the line.
 
-**Uninstall**
+## Uninstall
 
 You can disable the hooks any time by removing the files in `$(git rev-parse --git-dir)/hooks/`.
