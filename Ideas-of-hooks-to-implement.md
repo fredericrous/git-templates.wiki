@@ -1,3 +1,5 @@
+The following list is not a roadmap but a bunch of ideas thrown there:
+
 - post-commit: tag automatically when package version has been incremented (might be armful depending on your CD workflow)
 - pre-commit: lint more languages
 - pre-commit: check other languages Gemfile.lock, Pipfile.lock, Cargo.lock, composer.lock
