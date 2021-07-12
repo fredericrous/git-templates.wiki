@@ -1,4 +1,4 @@
-**Bypass one `pre-push` or `pre-commit` hook**
+## Bypass one `pre-push` or `pre-commit` hook
 
 You can use the flag `-c hook.skip=<name of hook>` to disable temporarely one hook. You can cumulate the `-c` flags to skip more hooks.
 
@@ -12,7 +12,7 @@ Append the option `--no-verify` to your `git push` or `git commit` command
 
 Note: the prepare-commit-msg and commit-msg hooks can't be bypassed this way
 
-**Warn instead of fail the commit**
+## Warn instead of fail the commit
 
 If you like having the warning but would prefer the commit or push not to fail, replace the line `exit $EXIT_CODE` in `pre-commit` and `pre-push` by `break` or just remove the line.
 
