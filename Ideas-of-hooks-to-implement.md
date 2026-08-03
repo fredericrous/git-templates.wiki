@@ -1,12 +1,16 @@
-The following list is not a roadmap but a bunch of ideas thrown there:
+# Archived — this page moved
 
-- post-commit: tag automatically when package version has been incremented (might be armful depending on your CD workflow)
-- pre-commit: lint more languages
-- pre-commit: check other languages Gemfile.lock, Pipfile.lock, Cargo.lock, composer.lock
-- pre-commit: check you are commiting with the usual gpg key (could be slow)
-- pre-push: check branch pattern for jira id
-- pre-push: prevent force push to a remote branch that has a different name (amolst impossible?)
-- commit-msg: commit msg alias. exemple: "."="(prev prefix): more on $(previous commit msg)"
-- commit-msg: force user to put a description that contains more than 3 words and a body that contains more than 5 words
+**Ideas now lives at [https://fredericrous.github.io/githooks/ideas.html](https://fredericrous.github.io/githooks/ideas.html).**
 
-Note: Functionallities that are covered by gitattributes and gitignore shouldn't be implemented as hooks.
+This wiki is no longer maintained. Its pages were migrated into the
+repository's `docs/` directory, which is versioned with the code, reviewed in
+pull requests, and published as a site.
+
+That mattered more than the move: several pages here had drifted into being
+actively wrong. Opt-Out described `hook.skip` as matching by glob — the exact
+coupling the project removed — and recommended `rm $(git rev-parse
+--git-dir)/hooks/*`, which deletes hooks other tools installed.
+Hooks-implemented listed nine checks where there are twenty. A wiki cannot be
+reviewed alongside the change that invalidates it, which is how it got there.
+
+The original text remains in this wiki's git history.

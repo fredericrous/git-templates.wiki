@@ -1,21 +1,16 @@
-## Bypass one `pre-push` or `pre-commit` hook
+# Archived — this page moved
 
-You can use the flag `-c hook.skip=<name of hook>` to disable temporarely one hook. You can cumulate the `-c` flags to skip more hooks.
+**Opting out now lives at [https://fredericrous.github.io/githooks/opting-out.html](https://fredericrous.github.io/githooks/opting-out.html).**
 
-`<name of hook>` works as a glob pattern. For example `-c hook.skip=lint` would match `pre-commit-lint-js` and `pre-commit-lint-json-yaml`.
+This wiki is no longer maintained. Its pages were migrated into the
+repository's `docs/` directory, which is versioned with the code, reviewed in
+pull requests, and published as a site.
 
-You can set the flag permanently for the repository with `git config --add hook.skip <name of hook>`
+That mattered more than the move: several pages here had drifted into being
+actively wrong. Opt-Out described `hook.skip` as matching by glob — the exact
+coupling the project removed — and recommended `rm $(git rev-parse
+--git-dir)/hooks/*`, which deletes hooks other tools installed.
+Hooks-implemented listed nine checks where there are twenty. A wiki cannot be
+reviewed alongside the change that invalidates it, which is how it got there.
 
-**Bypass all hooks on `pre-push` or `pre-commit`**
-
-Append the option `--no-verify` to your `git push` or `git commit` command
-
-Note: the prepare-commit-msg and commit-msg hooks can't be bypassed this way
-
-## Warn instead of fail the commit
-
-If you like having the warning but would prefer the commit or push not to fail, replace the line `exit $EXIT_CODE` in `pre-commit` and `pre-push` by `break` or just remove the line.
-
-## Uninstall
-
-You can disable the hooks any time by removing the files in `$(git rev-parse --git-dir)/hooks/`.
+The original text remains in this wiki's git history.

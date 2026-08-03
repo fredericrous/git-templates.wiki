@@ -1,27 +1,16 @@
-Welcome to the git-templates wiki!
+# Archived — this page moved
 
-Refer to the [Readme](https://github.com/fredericrous/git-templates/) for install instructions, then head to one of these sections:
+**Documentation now lives at [https://fredericrous.github.io/githooks/](https://fredericrous.github.io/githooks/).**
 
-[Coding Flow](https://github.com/fredericrous/git-templates/wiki/Coding-Flow)
+This wiki is no longer maintained. Its pages were migrated into the
+repository's `docs/` directory, which is versioned with the code, reviewed in
+pull requests, and published as a site.
 
-> An explanation of where the hooks fit in your git "flow"
+That mattered more than the move: several pages here had drifted into being
+actively wrong. Opt-Out described `hook.skip` as matching by glob — the exact
+coupling the project removed — and recommended `rm $(git rev-parse
+--git-dir)/hooks/*`, which deletes hooks other tools installed.
+Hooks-implemented listed nine checks where there are twenty. A wiki cannot be
+reviewed alongside the change that invalidates it, which is how it got there.
 
-[Commit Prefix](https://github.com/fredericrous/git-templates/wiki/Commit-Prefix)
-
-> List of prefix your commit summaries should contain
-
-[Hooks Implemented](https://github.com/fredericrous/git-templates/wiki/Hooks-implemented)
-
-> All the hooks that are triggered when you execute a git command
-
-[Ideas of hooks to implement](https://github.com/fredericrous/git-templates/wiki/Ideas-of-hooks-to-implement)
-
-> A list of ideas, not a roadmap
-
-[Opt Out](https://github.com/fredericrous/git-templates/wiki/Opt-Out)
-
-> Bypass a check, a hook or uninstall it
-
-[Similar Projects](https://github.com/fredericrous/git-templates/wiki/Similar-projects)
-
-> A list of similar projects and a word about hook managers
+The original text remains in this wiki's git history.

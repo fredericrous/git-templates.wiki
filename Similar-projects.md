@@ -1,19 +1,16 @@
-## List of similar projects:
+# Archived — this page moved
 
-- <https://github.com/okonet/lint-staged>
-- <https://github.com/folke/devmoji>
-- <https://github.com/negokaz/git-fancy-message-prefix>
-- <https://github.com/conventional-changelog/commitlint>
-- <https://github.com/greg0ire/git_template>
+**Similar projects now lives at [https://fredericrous.github.io/githooks/similar-projects.html](https://fredericrous.github.io/githooks/similar-projects.html).**
 
-## A word about hook managers
+This wiki is no longer maintained. Its pages were migrated into the
+repository's `docs/` directory, which is versioned with the code, reviewed in
+pull requests, and published as a site.
 
-A note on hook managers. Below is a list. Each has advantages and flows. Some have prebuilt hooks that the others don't.
-The approach here is not to try to create a new challenger.
-But to suggest a different approach, keep it simple with a template that is easy to modify.
-You don't have zsh? convert the script to bash or powershell. You don't have nodejs? don't use the *.js hooks, or find others that fit you.
+That mattered more than the move: several pages here had drifted into being
+actively wrong. Opt-Out described `hook.skip` as matching by glob — the exact
+coupling the project removed — and recommended `rm $(git rev-parse
+--git-dir)/hooks/*`, which deletes hooks other tools installed.
+Hooks-implemented listed nine checks where there are twenty. A wiki cannot be
+reviewed alongside the change that invalidates it, which is how it got there.
 
-- <https://github.com/sds/overcommit> [Ruby]
-- <https://github.com/evilmartians/lefthook> [Go]
-- <https://github.com/pre-commit/pre-commit> [Python]
-- <https://github.com/typicode/husky> [Javascript]
+The original text remains in this wiki's git history.

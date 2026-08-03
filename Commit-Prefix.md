@@ -1,17 +1,16 @@
-The complete list of Prefixes
+# Archived — this page moved
 
-| Icon | Prefix | Description |
-| - | - | - |
-| 👷  | build | Add or update CI build system |
-| 🔧  | chore | Changes to the configuration files or auxiliary tools and libraries such as documentation generation |
-| 📝  | docs | Documentation only changes |
-| ✨  | feat | Introduce new features |
-| 🐛  | fix | Fix a bug |
-| ⚡️  | perf | Improves performance |
-| ♻️  | refactor | A code change that neither fixes a bug nor adds a feature |
-| ⏪️  | revert | Revert changes. Ideally done with the `git revert` command |
-| 🎨  | style | Improve structure / format of the code |
-| 🚨  | test | Add, update, or pass tests |
-| ➕  | add | Add files as part of a larger feature |
-| ➖  | remove | opposite of add: |
+**Commit convention now lives at [https://fredericrous.github.io/githooks/commit-convention.html](https://fredericrous.github.io/githooks/commit-convention.html).**
 
+This wiki is no longer maintained. Its pages were migrated into the
+repository's `docs/` directory, which is versioned with the code, reviewed in
+pull requests, and published as a site.
+
+That mattered more than the move: several pages here had drifted into being
+actively wrong. Opt-Out described `hook.skip` as matching by glob — the exact
+coupling the project removed — and recommended `rm $(git rev-parse
+--git-dir)/hooks/*`, which deletes hooks other tools installed.
+Hooks-implemented listed nine checks where there are twenty. A wiki cannot be
+reviewed alongside the change that invalidates it, which is how it got there.
+
+The original text remains in this wiki's git history.
